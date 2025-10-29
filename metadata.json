@@ -1,0 +1,5 @@
+{
+  "name": "VBA Code Generator",
+  "description": "An application that generates a sample and a corresponding VBA program when you enter what you want to do. It helps users visualize the result and get the necessary code for Excel, Word, and other Office applications.",
+  "requestFramePermissions": []
+}
